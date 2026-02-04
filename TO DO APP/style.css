@@ -1,0 +1,117 @@
+ *{
+    margin: 0px;
+    padding: 0px;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+.main-container{
+    background-color: rgb(74, 146, 174);
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+.main-box{
+ 
+ background-color: rgb(243 253 250);
+ width: 60%;
+ height: 40vh;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+padding: 10px;
+display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  padding: 20px;
+} 
+.header{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+.main-box h2{
+    font-size: large;
+    font-weight: 700;
+    color: rgb(71, 71, 245);
+    padding: 10px 0px;
+}
+.main-box img {
+    margin: 0px 10px;
+}
+.addtasks {
+    display: flex;
+    align-items: center;
+    padding: 5px 12px;
+    gap: 10px;
+    background-color: rgb(186, 184, 184);
+    margin: 12px;
+    height: 40px;
+    border-radius: 8px;
+}
+.addtasks button{
+    right: 0px;
+    background-color: orange;
+    border-radius: 30px;
+    width: 7vw;
+    padding: 2px 12px;
+    text-align: center;
+    border: none;
+    cursor: pointer;
+}
+.addtasks input{
+    flex: 1;
+    border-radius: 25px;
+    padding: 2px 12px;
+    text-align: center;
+    border: none;
+}
+/* about list */
+#list{
+    list-style: none;
+    padding: 20px;
+    position: relative;
+    font-size: 19px;
+    display: flex;
+     flex-direction: column;
+     gap: 10px 10px ;
+}
+ul li{
+    padding: 7px;
+    cursor: pointer;
+    padding: 7px 7px 7px 50px; 
+}
+ul li::before {
+    height: 27px;
+    width: 28px;
+    border-radius: 50%;
+    content: ' ';
+    position: absolute;
+    border: 2px solid gray;
+    left: 10px;
+    margin: 0px 10px ;
+    background-position: center;
+    background-size: cover;
+
+}
+.checked{
+    text-decoration: line-through;
+}
+ ul li.checked::before{
+    background-image: url(Checked.png);
+} 
+ul li span{
+    position: absolute;
+    right: 20px;
+    width: 30px;
+    height: 30px;
+    background-position: center;
+    border-radius: 50%;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+ul li span:hover{
+ background-color: rgb(174, 174, 174);
+}

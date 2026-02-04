@@ -1,0 +1,24 @@
+.account{
+    display: flex;
+    justify-content: center;
+    margin: 10px 10px;
+
+}
+.image{
+    display: block;
+    margin: 0 auto;
+}
+.counter{
+    /* display: block;
+    margin: 0 auto; */
+    display: flex;
+    justify-content: center;
+    margin: 10px 10px;
+
+}
+.followers{
+    display: flex;
+    justify-content: center;
+    margin: 10px 10px;
+
+}
